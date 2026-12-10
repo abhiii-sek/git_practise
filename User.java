@@ -1,8 +1,8 @@
 public class User{
-	public String name;
-	public String phone_number;
-	public String state;
-	public int id;
+	private String name;
+	private String phone_number;
+	private String state;
+	private int id;
 	
-	public String address;
+	private String address;
 }
