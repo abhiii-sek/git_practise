@@ -1,5 +1,5 @@
 public class User{
-	private String name;
+	private String full_name;
 	private String phone_number;
 	private String state;
 	private int id;
