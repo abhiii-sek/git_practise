@@ -1,6 +1,6 @@
 public class User{
 	private String full_name;
-	private String phone_number;
+	private String contact_number;
 	private String state;
 	private int id;
 	
